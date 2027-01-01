@@ -4,6 +4,8 @@ A curated list of genuinely useful free tools that run in your browser — for i
 
 **Disclosure:** entries marked 🧰 are from [TOOLBOX 365](https://toolbox365.pages.dev/), a free tools site maintained by the author of this list. Everything else is a well-known third-party tool included because it is genuinely good at its job. Honest trade-offs are noted for every entry, including our own.
 
+TOOLBOX 365 currently provides 95 free English/Arabic tools. The entries below are a selected subset, not the full catalogue: https://toolbox365.pages.dev/ · https://toolbox365.pages.dev/ar/
+
 ## Contents
 
 - [Images](#images)
@@ -32,12 +34,17 @@ A curated list of genuinely useful free tools that run in your browser — for i
 - [iLovePDF](https://www.ilovepdf.com/) — The most complete free PDF suite (merge, split, compress, convert, sign). Files are uploaded, and the free tier caps tasks per hour.
 - [Sejda](https://www.sejda.com/) — Strong PDF editor and converter with a generous free tier (a few tasks per hour). Upload-based, though files are auto-deleted.
 - [PDF24 Tools](https://tools.pdf24.org/) — Large free collection, including OCR and PDF-to-Word. Upload-based; interface carries ads.
-- 🧰 [Merge PDF](https://toolbox365.pages.dev/tools/merge-pdf/) — Combine PDFs entirely in your browser — nothing is uploaded, which matters for contracts and ID documents. No compression or OCR.
+- 🧰 [Merge PDF](https://toolbox365.pages.dev/tools/merge-pdf/) — Combine PDFs entirely in your browser — nothing is uploaded, which matters for contracts and ID documents. Compression and Arabic OCR are separate local tools below.
 - 🧰 [Split PDF](https://toolbox365.pages.dev/tools/split-pdf/) — Extract page ranges into a new PDF, locally.
 - 🧰 [Images to PDF](https://toolbox365.pages.dev/tools/images-to-pdf/) — Turn JPG/PNG photos into one PDF locally — handy for scanned documents.
 - 🧰 [Rotate PDF](https://toolbox365.pages.dev/tools/rotate-pdf/) and 🧰 [Delete PDF Pages](https://toolbox365.pages.dev/tools/pdf-page-remover/) — Quick local fixes for scanned pages.
 
-> Rule of thumb: if a PDF is sensitive, prefer a local tool; if you need OCR or Office conversion, an upload-based suite is still the practical choice.
+- 🧰 [PDF Compressor](https://toolbox365.pages.dev/tools/pdf-compressor/) — Compress a PDF locally at 200/150/110 DPI and compare sizes before downloading. Pages are rebuilt as images, so selectable text and links are lost; keep the original.
+- 🧰 [Arabic OCR](https://toolbox365.pages.dev/tools/arabic-ocr/) — Extract Arabic, Arabic+English, or English text from images and the first pages of a PDF with a self-hosted in-browser engine. Review names and numbers; handwriting is limited.
+- 🧰 [Application File Packager](https://toolbox365.pages.dev/tools/application-file-packager/) — Order, rename, compress images, and merge application documents into one ready PDF or ZIP locally. Existing PDF pages keep their original size.
+- 🧰 [Table Image to Excel](https://toolbox365.pages.dev/tools/table-image-to-excel/) — OCR a table image into an editable grid and export XLSX/CSV locally. Skewed photos can merge columns, so proofread.
+
+> Rule of thumb: if a PDF is sensitive, prefer a local tool. For PDF-to-Word or complex layout conversion, an upload-based suite may still be the practical choice; check its deletion policy first.
 
 ## Text & writing
 
@@ -68,6 +75,10 @@ A curated list of genuinely useful free tools that run in your browser — for i
 - 🧰 [Percentage Calculator](https://toolbox365.pages.dev/tools/percentage-calculator/), 🧰 [Age Calculator](https://toolbox365.pages.dev/tools/age-calculator/), 🧰 [Unit Converter](https://toolbox365.pages.dev/tools/unit-converter/), 🧰 [Loan Calculator](https://toolbox365.pages.dev/tools/loan-calculator/) — Fast, local, no sign-up.
 - 🧰 [Pomodoro Timer](https://toolbox365.pages.dev/tools/pomodoro-timer/) — Focus timer that runs in a tab.
 
+- 🧰 [Link Guardian](https://toolbox365.pages.dev/tools/link-guardian/) — Inspect a suspicious URL locally for real-domain tricks, brand imitation, shorteners, and risky downloads. It does not visit the site, so a clean result is not a safety guarantee.
+- 🧰 [Deadline Radar](https://toolbox365.pages.dev/tools/deadline-radar/) — Countdowns and calendar export for Ramadan, exams, back-to-school, and year-end dates, with estimates labeled.
+- 🧰 [Smart Shop Card](https://toolbox365.pages.dev/tools/smart-shop-card/) — Generate a QR/WhatsApp shop card with prices and Ramadan hours, plus a downloadable self-contained HTML page.
+
 ## Arabic-language tools
 
 Tools for Arabic text and the Arab world are underserved by English-first sites. These fill real gaps:
@@ -84,12 +95,16 @@ Tools for Arabic text and the Arab world are underserved by English-first sites.
 - 🧰 [BEM/BAC Average Calculator](https://toolbox365.pages.dev/ar/tools/bem-bac-average-calculator/) — Algerian BEM and Baccalaureate averages using official subject coefficients.
 - 🧰 [CCP/RIP Key Calculator](https://toolbox365.pages.dev/ar/tools/ccp-rip-key/) — Compute the check key for Algerian CCP accounts and RIP numbers. Always confirm with your bank/post office before transferring.
 
+- 🧰 [Arabic PDF Text Fixer](https://toolbox365.pages.dev/ar/tools/arabic-pdf-text-fixer/) — Repair reversed or fragmented Arabic copied from PDFs, locally in the browser.
+- 🧰 [Ramadan Imsakiya](https://toolbox365.pages.dev/ar/tools/ramadan-imsakiya/) — Calculated Ramadan imsak/iftar times for 338 cities, printable month, and embed widget. Estimates only; follow mosque adhan and official moon sighting.
+- 🧰 [Algeria Currency Rates](https://toolbox365.pages.dev/ar/tools/algeria-currency-rates/) — Official Bank of Algeria rates beside parallel-market indications, with date and legal disclaimer. Indications are not an offer to trade.
+
 Most TOOLBOX 365 tools above also exist in English — remove `/ar` from the URL.
 
 ## How to choose
 
 1. **Sensitive files** (IDs, contracts, private photos): prefer tools that process locally in the browser — Squoosh, CyberChef, SVGOMG and the 🧰 tools above.
-2. **Heavy conversions** (OCR, PDF→Word, background removal): upload-based suites (iLovePDF, Sejda, remove.bg) are still better; check their deletion policy first.
+2. **Heavy conversions** (PDF-to-Word, complex OCR layouts): upload-based suites (iLovePDF, Sejda, remove.bg) may still be better; check their deletion policy first. For Arabic OCR and PDF compression, the local 🧰 tools above avoid uploading the document.
 3. **Anything permanent** (printed QR codes, shared links): avoid services whose free tier can expire or hold your content hostage.
 4. **Never paste secrets** (passwords, tokens, private keys) into a tool you don't trust — use a local one.
 
