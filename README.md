@@ -4,7 +4,7 @@ A curated list of genuinely useful free tools that run in your browser — for i
 
 **Disclosure:** entries marked 🧰 are from [TOOLBOX 365](https://toolbox365.pages.dev/), a free tools site maintained by the author of this list. Everything else is a well-known third-party tool included because it is genuinely good at its job. Honest trade-offs are noted for every entry, including our own.
 
-TOOLBOX 365 currently provides 95 free English/Arabic tools. The entries below are a selected subset, not the full catalogue: https://toolbox365.pages.dev/ · https://toolbox365.pages.dev/ar/
+TOOLBOX 365 currently provides 97 free English/Arabic tools. The entries below are a selected subset, not the full catalogue: https://toolbox365.pages.dev/ · https://toolbox365.pages.dev/ar/
 
 ## Contents
 
@@ -76,6 +76,7 @@ TOOLBOX 365 currently provides 95 free English/Arabic tools. The entries below a
 - 🧰 [Pomodoro Timer](https://toolbox365.pages.dev/tools/pomodoro-timer/) — Focus timer that runs in a tab.
 
 - 🧰 [Link Guardian](https://toolbox365.pages.dev/tools/link-guardian/) — Inspect a suspicious URL locally for real-domain tricks, brand imitation, shorteners, and risky downloads. It does not visit the site, so a clean result is not a safety guarantee.
+- 🧰 [APK Guardian & Rescue](https://toolbox365.pages.dev/tools/apk-guardian-rescue/) — Inspect a suspicious APK's name, size, package structure and circumstances locally before installing, plus emergency rescue steps if you already did. Honestly not an antivirus: it never runs or uploads the file, and a clean result is not a safety guarantee.
 - 🧰 [Deadline Radar](https://toolbox365.pages.dev/tools/deadline-radar/) — Countdowns and calendar export for Ramadan, exams, back-to-school, and year-end dates, with estimates labeled.
 - 🧰 [Smart Shop Card](https://toolbox365.pages.dev/tools/smart-shop-card/) — Generate a QR/WhatsApp shop card with prices and Ramadan hours, plus a downloadable self-contained HTML page.
 
@@ -98,6 +99,7 @@ Tools for Arabic text and the Arab world are underserved by English-first sites.
 - 🧰 [Arabic PDF Text Fixer](https://toolbox365.pages.dev/ar/tools/arabic-pdf-text-fixer/) — Repair reversed or fragmented Arabic copied from PDFs, locally in the browser.
 - 🧰 [Ramadan Imsakiya](https://toolbox365.pages.dev/ar/tools/ramadan-imsakiya/) — Calculated Ramadan imsak/iftar times for 338 cities, printable month, and embed widget. Estimates only; follow mosque adhan and official moon sighting.
 - 🧰 [Algeria Currency Rates](https://toolbox365.pages.dev/ar/tools/algeria-currency-rates/) — Official Bank of Algeria rates beside parallel-market indications, with date and legal disclaimer. Indications are not an offer to trade.
+- 🧰 [Algeria Fan Hub — مركز الخضرة](https://toolbox365.pages.dev/ar/tools/algeria-fan-hub/) — Algeria match countdown, prediction and man-of-the-match cards, ideal lineup, qualification calculator and fan quiz. Unofficial fan tool with original artwork; expected match dates are labeled unconfirmed, and card photos never leave your device.
 
 Most TOOLBOX 365 tools above also exist in English — remove `/ar` from the URL.
 
