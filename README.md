@@ -36,6 +36,7 @@ A curated list of genuinely useful free tools that run in your browser — for i
 - 🧰 [Split PDF](https://toolbox365.pages.dev/tools/split-pdf/) — Extract page ranges into a new PDF, locally.
 - 🧰 [Images to PDF](https://toolbox365.pages.dev/tools/images-to-pdf/) — Turn JPG/PNG photos into one PDF locally — handy for scanned documents.
 - 🧰 [Rotate PDF](https://toolbox365.pages.dev/tools/rotate-pdf/) and 🧰 [Delete PDF Pages](https://toolbox365.pages.dev/tools/pdf-page-remover/) — Quick local fixes for scanned pages.
+- [PDFCraft](https://freewebapp.pages.dev/pdfcraft) — Free browser-based PDF toolkit (merge, split, compress, convert) with no sign-up. Limitation: no OCR.
 
 > Rule of thumb: if a PDF is sensitive, prefer a local tool; if you need OCR or Office conversion, an upload-based suite is still the practical choice.
 
