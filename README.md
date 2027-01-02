@@ -38,6 +38,7 @@ TOOLBOX 365 currently provides 97 free English/Arabic tools. The entries below a
 - 🧰 [Split PDF](https://toolbox365.pages.dev/tools/split-pdf/) — Extract page ranges into a new PDF, locally.
 - 🧰 [Images to PDF](https://toolbox365.pages.dev/tools/images-to-pdf/) — Turn JPG/PNG photos into one PDF locally — handy for scanned documents.
 - 🧰 [Rotate PDF](https://toolbox365.pages.dev/tools/rotate-pdf/) and 🧰 [Delete PDF Pages](https://toolbox365.pages.dev/tools/pdf-page-remover/) — Quick local fixes for scanned pages.
+- [PDFCraft](https://freewebapp.pages.dev/pdfcraft) — Free browser-based PDF toolkit (merge, split, compress, convert) with no sign-up. Limitation: no OCR.
 
 - 🧰 [PDF Compressor](https://toolbox365.pages.dev/tools/pdf-compressor/) — Compress a PDF locally at 200/150/110 DPI and compare sizes before downloading. Pages are rebuilt as images, so selectable text and links are lost; keep the original.
 - 🧰 [Arabic OCR](https://toolbox365.pages.dev/tools/arabic-ocr/) — Extract Arabic, Arabic+English, or English text from images and the first pages of a PDF with a self-hosted in-browser engine. Review names and numbers; handwriting is limited.
