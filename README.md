@@ -57,6 +57,7 @@ TOOLBOX 365 currently provides 97 free English/Arabic tools. The entries below a
 
 ## Developer tools
 
+- [BestJSON](https://bestjson.com/) — Format and validate JSON locally in the browser without signup. Free and closed source; structural conversion needs safely representable numbers or quoted identifiers.
 - [regex101](https://regex101.com/) — The reference regex tester: live matching, explanations, multiple flavors. Nothing beats it for learning regex.
 - [CyberChef](https://gchq.github.io/CyberChef/) — GCHQ's "cyber Swiss-army knife": hundreds of encoding, hashing and data operations you can chain. Fully local and open source.
 - [JSON Formatter (jsonformatter.org)](https://jsonformatter.org/) — Format, validate and explore JSON with a tree view. Paste-based; avoid pasting secrets into any online tool.
