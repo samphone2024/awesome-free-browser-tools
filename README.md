@@ -28,6 +28,7 @@ TOOLBOX 365 currently provides 97 free English/Arabic tools. The entries below a
 - 🧰 [Image Format Converter](https://toolbox365.pages.dev/tools/image-format-converter/) — Convert between JPG, PNG and WebP locally. For HEIC or AVIF you still need a dedicated converter.
 - [remove.bg](https://www.remove.bg/) — Best-in-class automatic background removal. Free preview is low-resolution; full resolution is paid, and images are uploaded.
 - [SVGOMG](https://jakearchibald.github.io/svgomg/) — Optimize SVG files with a live preview of every setting. Local, open source, by a Chrome engineer.
+- [LobbyClip photo layout](https://www.lobbyclip.com/#studio) — Combines two photos locally into a free PNG board without signup; limited to a fixed branded layout, with paid cloud AI video separate.
 
 ## PDF
 
